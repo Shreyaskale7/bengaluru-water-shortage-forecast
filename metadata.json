@@ -1,0 +1,5 @@
+{
+  "name": "Bengaluru Water Shortage Forecast",
+  "description": "An ML-based forecasting dashboard for BBMP zones, predicting water shortage risks and providing actionable advisories based on environmental indicators.",
+  "requestFramePermissions": []
+}
